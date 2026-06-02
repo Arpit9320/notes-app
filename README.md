@@ -6,7 +6,7 @@ A responsive Notes Management Application built using HTML, CSS, and Vanilla Jav
 
 ## Live Demo
 
-Coming Soon
+https://arpit9320.github.io/notes-app/
 
 ---
 
