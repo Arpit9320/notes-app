@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes.app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+
+        <div id="nav">
+
+            <h1>Notes Apps</h1>
+
+            <input class="search" type="text" placeholder="Search your notes....">
+
+            <button id="newNote">New Note</button>
+
+            <input type="checkbox" id="toggle" class="toggle-input">
+            <label for="toggle" class="toggle-slider"></label>   
+
+        </div>
+
+        <div id="cardContainer"></div>
+
+    </div>
+
+    <div id="noteModal" class="modal hidden">
+
+        <form class="modal-content" id="noteForm">
+
+            <h2>Create New Note</h2>
+
+            <input type="text" name="title" placeholder="Heading" class="modal-input" required minlength="3">
+            <input type="url" name="img" placeholder="Enter a Url...." class="modal-input">
+            <textarea name="description" placeholder="Description" class="modal-textarea" minlength="3"></textarea>
+            <input type="datetime-local" name="datetime" class="modal-input">
+            
+            <div class="category-group">
+                <p>Category</p>
+                <label><input type="radio" name="category" value="urgent" required>Urgent</label>
+                <label><input type="radio" name="category" value="important">Important</label>
+                <label><input type="radio" name="category" value="No rush">No rush</label>
+
+            </div>
+            
+
+            <div class="modal-actions">
+                <button type="button" id="cancelBtn">Cancel</button>
+                <button type="submit" id="createBtn">Confirm</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <div id="viewModal" class="modal hidden"></div>
+
+
+    <div id="EditModal" class="modal hidden  Editone">
+
+        <form class="modal-content" id="editForm">
+
+            <h2 id="modalcontentHeading">Edit This Note</h2>
+
+            <input type="text" name="title" placeholder="Heading" class="modal-input modaltitleEdit" required minlength="3">
+            <input type="url" name="img" placeholder="Enter a Url...." class="modal-input modalImgEdit">
+            <textarea name="description" placeholder="Description" class="modal-textarea  modalDesEdit" minlength="3"></textarea>
+            <input type="datetime-local" name="datetime" class="modal-input modalDateEdit">
+            
+            <div class="category-group">
+                <p>Category</p>
+                <label><input type="radio" name="category" class="EditRadio" value="urgent" required>Urgent</label>
+                <label><input type="radio" name="category" class="EditRadio" value="important">Important</label>
+                <label><input type="radio" name="category" class="EditRadio" value="No rush">No rush</label>
+
+            </div>
+            
+
+            <div class="modal-actions">
+                <button type="button" id="cancelBtnEdit">Cancel</button>
+                <button type="submit" id="createBtn">Confirm</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
